@@ -286,7 +286,7 @@ class _StatusFilterChipsState extends ConsumerState<_StatusFilterChips> {
           selected: _selected == -1,
           onSelected: (_) {
             setState(() => _selected = -1);
-            ref.read(taskProvider(widget.listId).notifier).loadTasks();
+            // ref.read(taskProvider(widget.listId).notifier).loadTasks();
           },
         ),
         ChoiceChip(
